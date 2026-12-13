@@ -9,16 +9,21 @@
   <rect width="880" height="250" rx="26" fill="url(#dotGrid)" />
   <rect x="1" y="1" width="878" height="248" rx="25" stroke="#262629" stroke-width="2" />
 
-  <!-- Subtle corner glyph dots -->
-  <circle cx="842" cy="34" r="4" fill="#D71921" />
+  <!-- Subtle corner glyph dots (live pulse) -->
+  <circle cx="842" cy="34" r="4" fill="#D71921">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
   <circle cx="826" cy="34" r="2.2" fill="#27272A" />
   <circle cx="812" cy="34" r="2.2" fill="#27272A" />
 
   <!-- Left AL. Dot-Matrix Badge -->
   <g transform="translate(46, 40)">
     <circle cx="85" cy="85" r="82" fill="#0E0E11" stroke="#27272A" stroke-width="1.8" />
-    <path d="M85 16 A69 69 0 1 1 24 118" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.92" />
-    <path d="M19 98 A69 69 0 0 1 66 19" stroke="#D71921" stroke-width="3.6" stroke-linecap="round" />
+    <g>
+      <path d="M85 16 A69 69 0 1 1 24 118" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.92" />
+      <path d="M19 98 A69 69 0 0 1 66 19" stroke="#D71921" stroke-width="3.6" stroke-linecap="round" />
+      <animateTransform attributeName="transform" type="rotate" from="0 85 85" to="360 85 85" dur="24s" repeatCount="indefinite" />
+    </g>
 
     <!-- Dot 'A' -->
     <g fill="#FFFFFF">
@@ -42,7 +47,10 @@
       <circle cx="85" cy="114" r="3" /><circle cx="93" cy="114" r="3" /><circle cx="101" cy="114" r="3" /><circle cx="109" cy="114" r="3" />
     </g>
 
-    <circle cx="123" cy="113" r="4.5" fill="#D71921" />
+    <circle cx="123" cy="113" r="4.5" fill="#D71921">
+      <animate attributeName="r" values="4.5;5.6;4.5" dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.65;1" dur="2s" repeatCount="indefinite" />
+    </circle>
   </g>
 
   <!-- Right Bio Block -->

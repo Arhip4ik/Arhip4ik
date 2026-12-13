@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" fill="none">
-  <path d="M20 12 Q45 2 70 12 T120 12 T170 12 T220 12 T270 12 T320 12 T370 12 T420 12 T470 12 T520 12 T570 12 T620 12 T670 12 T720 12 T770 12 T820 12 T860 12" stroke="#D71921" stroke-width="2.6" stroke-linecap="round" fill="none" />
+  <path d="M20 12 Q45 2 70 12 T120 12 T170 12 T220 12 T270 12 T320 12 T370 12 T420 12 T470 12 T520 12 T570 12 T620 12 T670 12 T720 12 T770 12 T820 12 T860 12" stroke="#262629" stroke-width="2.4" stroke-linecap="round" fill="none" />
+  <path d="M20 12 Q45 2 70 12 T120 12 T170 12 T220 12 T270 12 T320 12 T370 12 T420 12 T470 12 T520 12 T570 12 T620 12 T670 12 T720 12 T770 12 T820 12 T860 12" stroke="#D71921" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="140 740" fill="none">
+    <animate attributeName="stroke-dashoffset" from="880" to="0" dur="4.5s" repeatCount="indefinite" />
+  </path>
   <text x="440" y="36" text-anchor="middle" fill="#8C8C91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2">NOTHING OS PROFILE · ARHIPLAB</text>
 </svg>

@@ -157,11 +157,19 @@ def main() -> None:
             dash = ""
             txt_col = "#686870"
 
-        cells_svg.append(
-            f'<rect x="{x}" y="{y}" width="36" height="34" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="1.4"{dash} />'
-            f'<text x="{x + 18}" y="{y + 21}" text-anchor="middle" fill="{txt_col}" '
-            f'font-family="ui-monospace, monospace" font-size="11" font-weight="700">{d.day}</text>'
-        )
+        if is_today:
+            cells_svg.append(
+                f'<rect x="{x}" y="{y}" width="36" height="34" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="1.4">'
+                f'<animate attributeName="opacity" values="1;0.65;1" dur="2.2s" repeatCount="indefinite" /></rect>'
+                f'<text x="{x + 18}" y="{y + 21}" text-anchor="middle" fill="{txt_col}" '
+                f'font-family="ui-monospace, monospace" font-size="11" font-weight="700">{d.day}</text>'
+            )
+        else:
+            cells_svg.append(
+                f'<rect x="{x}" y="{y}" width="36" height="34" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="1.4"{dash} />'
+                f'<text x="{x + 18}" y="{y + 21}" text-anchor="middle" fill="{txt_col}" '
+                f'font-family="ui-monospace, monospace" font-size="11" font-weight="700">{d.day}</text>'
+            )
 
     weekday_headers = "".join(
         f'<text x="{544 + i * 44 + 18}" y="82" text-anchor="middle" fill="#8C8C91" '
@@ -200,7 +208,9 @@ def main() -> None:
   <!-- Header -->
   <g transform="translate(28, 24)">
     <rect width="34" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1.2" />
-    <circle cx="17" cy="17" r="5" fill="#D71921" />
+    <circle cx="17" cy="17" r="5" fill="#D71921">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
     <text x="48" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.8">АКТИВНОСТЬ НА GITHUB</text>
   </g>
 
