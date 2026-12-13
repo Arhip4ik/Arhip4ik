@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Архип — ArhipLab" width="880" />
+<img src="assets/hero.svg" alt="Архип — ArhipLab" width="100%" />
 
 <br/><br/>
 
@@ -10,24 +10,22 @@
 
 <br/><br/>
 
-<img src="assets/about.svg" alt="Что я делаю" width="880" />
+<img src="assets/about.svg" alt="Что я делаю" width="100%" />
 
 <br/><br/>
 
-<img src="assets/stack.svg" alt="Мой стек" width="880" />
+<img src="assets/stack.svg" alt="Мой стек" width="100%" />
 
 <br/><br/>
 
-<a href="https://github.com/Arhip4ik/arhiplab-diary"><img src="assets/project-diary.svg" alt="arhiplab-diary" width="432" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/Arhip4ik"><img src="assets/project-core.svg" alt="ArhipLab // Core" width="432" /></a>
+<a href="https://github.com/Arhip4ik/arhiplab-diary"><img src="assets/project-diary.svg" alt="arhiplab-diary" width="49%" /></a> <a href="https://github.com/Arhip4ik"><img src="assets/project-core.svg" alt="ArhipLab // Core" width="49%" /></a>
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Активность на GitHub" width="880" />
+<img src="assets/stats.svg" alt="Активность на GitHub" width="100%" />
 
 <br/><br/>
 
-<img src="assets/footer.svg" alt="Nothing OS Profile" width="880" />
+<img src="assets/footer.svg" alt="Nothing OS Profile" width="100%" />
 
 </div>
