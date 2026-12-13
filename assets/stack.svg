@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" fill="none">
+  <rect x="1" y="1" width="878" height="212" rx="25" fill="#09090B" stroke="#262629" stroke-width="2" />
+
+  <!-- Section header -->
+  <g transform="translate(28, 26)">
+    <rect width="34" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1.2" />
+    <text x="17" y="21" text-anchor="middle" fill="#D71921" font-family="ui-monospace, monospace" font-size="12" font-weight="700">&lt;/&gt;</text>
+    <text x="48" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.8">МОЙ СТЕК</text>
+  </g>
+
+  <!-- Row 1: КОД -->
+  <g transform="translate(28, 78)">
+    <rect width="128" height="32" rx="16" fill="#FFFFFF" />
+    <text x="64" y="21" text-anchor="middle" fill="#000000" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.8">КОД</text>
+
+    <rect x="140" y="0" width="94" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="187" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Kotlin</text>
+
+    <rect x="242" y="0" width="94" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="289" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Python</text>
+
+    <rect x="344" y="0" width="84" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="386" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Bash</text>
+
+    <rect x="436" y="0" width="84" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="478" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">SQL</text>
+  </g>
+
+  <!-- Row 2: ANDROID -->
+  <g transform="translate(28, 120)">
+    <rect width="128" height="32" rx="16" fill="#18181B" stroke="#27272A" stroke-width="1" />
+    <text x="64" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.8">ANDROID</text>
+
+    <rect x="140" y="0" width="154" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="217" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Jetpack Compose</text>
+
+    <rect x="302" y="0" width="86" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="345" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Room</text>
+
+    <rect x="396" y="0" width="106" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="449" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Retrofit</text>
+
+    <rect x="510" y="0" width="98" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="559" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">OkHttp</text>
+  </g>
+
+  <!-- Row 3: СИСТЕМА И ИБ -->
+  <g transform="translate(28, 162)">
+    <rect width="128" height="32" rx="16" fill="#18181B" stroke="#D71921" stroke-width="1" />
+    <text x="64" y="21" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.6">ИБ И LINUX</text>
+
+    <rect x="140" y="0" width="128" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="204" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Arch / Garuda</text>
+
+    <rect x="276" y="0" width="118" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="335" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">HTTPS / TLS</text>
+
+    <rect x="402" y="0" width="122" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="463" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Web AppSec</text>
+
+    <rect x="532" y="0" width="118" height="32" rx="12" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <text x="591" y="21" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Keystore R8</text>
+  </g>
+</svg>

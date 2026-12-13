@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" fill="none">
+  <rect x="1" y="1" width="148" height="42" rx="21" fill="#0E0E11" stroke="#27272A" stroke-width="1.5" />
+  <circle cx="24" cy="22" r="4" fill="#FFFFFF" />
+  <text x="84" y="27" text-anchor="middle" fill="#EAEAEA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.8">GITHUB</text>
+</svg>

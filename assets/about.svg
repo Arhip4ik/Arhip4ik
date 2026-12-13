@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" fill="none">
+  <rect x="1" y="1" width="878" height="234" rx="25" fill="#09090B" stroke="#262629" stroke-width="2" />
+
+  <!-- Section header -->
+  <g transform="translate(28, 26)">
+    <rect width="34" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1.2" />
+    <circle cx="17" cy="17" r="5" fill="#D71921" />
+    <text x="48" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.8">ЧТО Я ДЕЛАЮ</text>
+  </g>
+
+  <!-- Row 1 -->
+  <g transform="translate(28, 78)">
+    <rect width="824" height="42" rx="14" fill="#111114" stroke="#222227" stroke-width="1" />
+    <circle cx="22" cy="21" r="10" fill="#1B1B20" />
+    <text x="22" y="25" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10" font-weight="700">&lt;/&gt;</text>
+    <text x="44" y="26" fill="#EAEAEA" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Android-клиенты на Kotlin &amp; Jetpack Compose (Offline-First)</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(28, 128)">
+    <rect width="824" height="42" rx="14" fill="#111114" stroke="#222227" stroke-width="1" />
+    <circle cx="22" cy="21" r="10" fill="#1B1B20" />
+    <circle cx="22" cy="21" r="3.5" fill="#D71921" />
+    <text x="44" y="26" fill="#EAEAEA" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Кибербезопасность: Web AppSec (XSS/CSRF/IDOR), анализ трафика, TLS &amp; Keystore</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(28, 178)">
+    <rect width="824" height="42" rx="14" fill="#111114" stroke="#222227" stroke-width="1" />
+    <circle cx="22" cy="21" r="10" fill="#1B1B20" />
+    <text x="22" y="25" text-anchor="middle" fill="#8C8C91" font-family="ui-monospace, monospace" font-size="10" font-weight="700">$_</text>
+    <text x="44" y="26" fill="#EAEAEA" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Python-инструменты, автоматизация и администрирование Arch / Garuda Linux</text>
+  </g>
+</svg>
