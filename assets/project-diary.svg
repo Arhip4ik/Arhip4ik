@@ -11,7 +11,7 @@
   <!-- Title + badge -->
   <text x="24" y="88" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700">arhiplab-diary</text>
   <rect x="212" y="70" width="66" height="22" rx="11" fill="#FFFFFF" />
-  <text x="245" y="85" text-anchor="middle" fill="#000000" font-family="ui-monospace, monospace" font-size="10" font-weight="700">v2.6.1</text>
+  <text x="245" y="85" text-anchor="middle" fill="#000000" font-family="ui-monospace, monospace" font-size="10" font-weight="700">v2.7.0</text>
 
   <!-- Description -->
   <text x="24" y="114" fill="#8C8C91" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">Android-клиент «Моя школа» в стиле Nothing OS.</text>
